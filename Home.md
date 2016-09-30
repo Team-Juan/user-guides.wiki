@@ -1,1 +1,1 @@
-Welcome to the user-guides wiki!
+Welcome to our User Guides.
