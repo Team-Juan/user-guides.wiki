@@ -1,1 +1,1 @@
-Created by Team One for Business Programming Concepts.
+Created and maintained by Team One for Business Programming Concepts.
