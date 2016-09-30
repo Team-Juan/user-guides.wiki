@@ -1,1 +1,1 @@
-Welcome to the user-guides wiki!
+SQL User Guide will be completed soon.
