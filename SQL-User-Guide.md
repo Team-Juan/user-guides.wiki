@@ -102,3 +102,7 @@ In order to remove a table from the database, issue the DROP command.
 In order to remove a database entirely, same as before.
 
 `DROP DATABASE UniversityDB;`
+
+## SQL Challenge
+
+Take the SQL Challenge here: [Click](https://github.com/Team-Juan/user-guides/wiki/SQL-Challenge)
