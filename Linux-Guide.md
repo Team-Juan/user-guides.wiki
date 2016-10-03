@@ -13,8 +13,8 @@ When starting the server, sign in with the username that is connected to the ser
 "pwd"  -This will print out your working directory.    
 "cp name.txt name"  -Using the cp command, you can copy a file (name.txt) and paste it into a sub directory (name).    
 "rm name.txt"  -The rm command will let you remove a file, just give the file's name.    
-"mv name.txt EMAN.txt"  -This will rename the file.      
-"mv EMAN.txt name"  -The mv command can also be used to move a file to another folder.     
+"mv name.txt eman.txt"  -This will rename the file.      
+"mv eman.txt name"  -The mv command can also be used to move a file to another folder.     
 
 ### Other Commands
 Testing
