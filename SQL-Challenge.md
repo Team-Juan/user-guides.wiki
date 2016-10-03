@@ -65,6 +65,7 @@ Delete all rows from the Employees and Products tables. Drop both tables. Drop t
 ### Solutions
 
 `/* Part 1 *\`
+
 `CREATE DATABASE MegaCorp;`
 
 `USE MegaCorp;`
@@ -91,3 +92,18 @@ Delete all rows from the Employees and Products tables. Drop both tables. Drop t
 `pDesc varChar(128),`
 
 `pPrice int);`
+
+
+`/* Part 2 *\`
+
+`INSERT INTO Employees(NULL, "John", "Doe", "Developer", 75000);`
+
+`INSERT INTO Employees(NULL, "Jane", "Smith", "Supervisor", 89000);`
+
+`INSERT INTO Employees(NULL, "Steve", "Johnson", "CEO", 125000);`
+
+`INSERT INTO Products(NULL, "Calculator", "Our premier calculator", 50);`
+
+`INSERT INTO Products(NULL, "XL Tablet", "Our biggest tablet yet!", 350);`
+
+`INSERT INTO Products(NULL, "Blue Baseball Cap", "It's so blue!", 10);`
