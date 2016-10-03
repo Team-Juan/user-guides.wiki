@@ -1,8 +1,8 @@
-## Logging In and Out
+### Logging In and Out
 This is a Test
 
-## Basic Commands
+### Basic Commands
 Testing
 
-## Other Commands
+### Other Commands
 Testing
