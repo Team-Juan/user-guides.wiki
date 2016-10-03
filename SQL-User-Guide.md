@@ -7,8 +7,8 @@ SQL is a programming language that stands for **S**tructured **Q**uery **L**angu
 SQL is used worldwide as a database management language. It is the standard language that nearly everyone uses when manipulating databases. In order to use SQL, you must issue query statement commands to the database. One such example of an SQL statement:
 
 
-`/* This is a comment. You can provide simple notes in comment blocks. *\`
-`SELECT sID, fName, lName FROM Students WHERE lName LIKE 'A%';`
+`/* This is a comment. You can provide simple notes in comment blocks. *\
+SELECT sID, fName, lName FROM Students WHERE lName LIKE 'A%';`
 
 
 ## Retrieving data from a database:
