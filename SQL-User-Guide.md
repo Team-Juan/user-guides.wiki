@@ -15,16 +15,44 @@ SQL is used worldwide as a database management language. It is the standard lang
 Capitalization of command words (such as SELECT) is not necessary, but makes your code easier to read, practice good habits! However, capitalization can matter when refereeing to specific databases, tables, or rows! A table named 'Students' is different from a table named 'sTuDeNtS' depending on the database software.
 
 
+## Creating a database/table
+
+In order to manipulate data in a database, you must first have a database. To create a database use the SQL statement:
+
+`CREATE DATABASE UniversityDB;`
+
+`USE UniversityDB;`
+
+This creates an empty database, next up we must create a table in this database. A table contains columns and rows of data. This data is what we want to manipulate. To create a table:
+
+`CREATE TABLE Students(`
+`sID int NOT NULL AUTO_INCREMENT,`
+`fName varChar(16) NOT NULL,`
+`lName varChar(24) NOT NULL,`
+`sYear int NOT NULL,`
+`sGPA decimal(4, 3) NOT NULL`
+`);`
+
+Let's explain each step:
+
+`CREATE TABLE Students( - Creates a table in the database named Students.`
+
+`sID int NOT NULL AUTO_INCREMENT, - Creates an integer column named sID. NOT NULL means that this row cannot be left blank. AUTO_INCREMENT means it will automatically assign a number to the row starting with 1.`
+
+`fName varChar(16) NOT NULL, - Creates a variable character column named fName. Maximum character length of this column is 16. In lName, maximum character length is 24.`
+
+`sGPA decimal(4, 3) NOT NULL - Creates a number column named sGPA. The number can have a maximum length of 4 numbers, with 3 of them being in the decimal place.`
+
 ## Retrieving data from a database:
 
 Retrieving data from a database is a simple task, that can evolve into a very complicated looking statement. To continue the example from above. Let's walk through each part of it.
 
 `SELECT - Is the command you use to retrieve data (rows) from the database.`
   
-`sID, fName, lName - These are column names from the database.  `
+`sID, fName, lName - These are column names from the database. A * can be used as a wildcard.`
 
-`FROM Students - This is the name of the table you are retrieving data from.  `
+`FROM Students - This is the name of the table you are retrieving data from.`
 
 `WHERE lName LIKE 'A%'- This is a conditional operator that allows you to specify specific conditions to meet with the data. In this instance, we will only retrieve rows from the table where the student's last name begins with an 'A'.`
 
-`; - This is the conclusion to your statement. This tells SQL to run all the proceeding code, without it, it will not execute! `
+`; - This is the conclusion to your statement. This tells SQL to run all the proceeding code, without it, it will not execute!`
