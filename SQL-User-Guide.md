@@ -53,6 +53,18 @@ Let's explain each step:
 
 ## Inserting data into the database.
 
+Now a database that has an empty table is not very useful, although I'm sure there is someone out there who could find use for an empty table. So in order to solve this problem we have to add rows to our table. To do this we complete an INSERT statement. There are two different methods of using an INSERT statement.
+
+`INSERT INTO Students(sID, fName, lName, sYear, sGPA)`
+
+`VALUES (NULL, "John", "Doe", 2018, 3.752);`
+
+Is the equivalent to:
+
+`INSERT INTO Students VALUES (NULL, "John", "Doe", 2018, 3.752);`
+
+It is only necessary to specify the column name when you are specifically inserting info into the specified column.
+
 ## Retrieving data from a database:
 
 Retrieving data from a database is a simple task, that can evolve into a very complicated looking statement. To continue the example from above. Let's walk through each part of it.
