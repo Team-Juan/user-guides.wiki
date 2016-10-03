@@ -26,11 +26,17 @@ In order to manipulate data in a database, you must first have a database. To cr
 This creates an empty database, next up we must create a table in this database. A table contains columns and rows of data. This data is what we want to manipulate. To create a table:
 
 `CREATE TABLE Students(`
+
 `sID int NOT NULL AUTO_INCREMENT,`
+
 `fName varChar(16) NOT NULL,`
+
 `lName varChar(24) NOT NULL,`
+
 `sYear int NOT NULL,`
+
 `sGPA decimal(4, 3) NOT NULL`
+
 `);`
 
 Let's explain each step:
@@ -42,6 +48,8 @@ Let's explain each step:
 `fName varChar(16) NOT NULL, - Creates a variable character column named fName. Maximum character length of this column is 16. In lName, maximum character length is 24.`
 
 `sGPA decimal(4, 3) NOT NULL - Creates a number column named sGPA. The number can have a maximum length of 4 numbers, with 3 of them being in the decimal place.`
+
+`); - This concludes the statement.`
 
 ## Retrieving data from a database:
 
