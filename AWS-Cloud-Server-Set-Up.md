@@ -15,7 +15,7 @@
 * Review all of the information you inserted and launch your instance
 * Your instance should now be running when you select instances on the left hand side
 
-## Shutting your Instances Down
+## Shutting  Down Your Instances
 * When your instance is running it is charging you money
 * In order to shut it down you must press Actions at the top of the page
 * Hover over "Instance State" and select "Stop"
