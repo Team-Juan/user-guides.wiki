@@ -4,7 +4,7 @@ Now that you have read the SQL user guide. You may be ready for the SQL challeng
 
 ### Part 1
 
-Create challenge:
+CREATE challenge:
 
 Create a database named 'MegaCorp'. This database will contain two tables, one named 'Employees' and one named 'Products'. The table structure will consist of the following:
 
@@ -19,6 +19,7 @@ Create a database named 'MegaCorp'. This database will contain two tables, one n
 `eTitle - The employee's title, maximum length is 20.`
 
 `eSalary - The employee's salary.`
+
 
 `Products:`
 
@@ -48,6 +49,13 @@ SELECT challenge:
 
 ### Part 4
 
+UPDATE challenge:
+
+* One of your employees got married and wants their last name changed to reflect their marriage.
+* One of your employees got a promotion and an increase in salary.
+* One of your products price increased due to a rise in production costs.
+* One of your products has a 10% discount.
+
 ### Part 5
 
 DELETE/DROP challenge:
@@ -55,3 +63,31 @@ DELETE/DROP challenge:
 Delete all rows from the Employees and Products tables. Drop both tables. Drop the database.
 
 ### Solutions
+
+`/* Part 1 *\`
+`CREATE DATABASE MegaCorp;`
+
+`USE MegaCorp;`
+
+`CREATE TABLE Employees(`
+
+`eID int NOT NULL AUTO_INCREMENT,`
+
+`fName varChar(16) NOT NULL,`
+
+`lName varChar(24) NOT NULL,`
+
+`eTitle varChar(20),`
+
+`eSalary int);`
+
+
+`CREATE TABLE Products(`
+
+`pID int NOT NULL AUTO_INCREMENT,`
+
+`pName varChar(24) NOT NULL,`
+
+`pDesc varChar(128),`
+
+`pPrice int);`
