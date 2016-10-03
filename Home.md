@@ -6,4 +6,4 @@
 * SQL/MYSQL
 * Java JDBC
 * Git/GitHub
-*AWS Cloud Server Setup
+* AWS Cloud Server Setup
