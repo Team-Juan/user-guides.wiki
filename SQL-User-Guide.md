@@ -12,6 +12,8 @@ SQL is used worldwide as a database management language. It is the standard lang
 
 `/* This SQL statement will be explained below. *\`
 
+Capitalization of command words (such as SELECT) is not necessary, but makes your code easier to read, practice good habits! However, capitalization can matter when refereeing to specific databases, tables, or rows! A table named 'Students' is different from a table named 'sTuDeNtS' depending on the database software.
+
 
 ## Retrieving data from a database:
 
