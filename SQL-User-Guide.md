@@ -55,7 +55,7 @@ Let's explain each step:
 
 Now a database that has an empty table is not very useful, although I'm sure there is someone out there who could find use for an empty table. So in order to solve this problem we have to add rows to our table. To do this we complete an INSERT statement. There are two different methods of using an INSERT statement.
 
-`INSERT INTO Students(sID, fName, lName, sYear, sGPA)`
+`INSERT INTO Students(sID, fName, lName, sYear, sGPA);`
 
 `VALUES (NULL, "John", "Doe", 2018, 3.752);`
 
@@ -80,3 +80,25 @@ Retrieving data from a database is a simple task, that can evolve into a very co
 `; - This is the conclusion to your statement. This tells SQL to run all the proceeding code, without it, it will not execute!`
 
 ## Modifying data in the database:
+
+Want to update a row in your database? You must issue the UPDATE statement.
+
+`UPDATE Students SET sGPA = '3.962' WHERE sID = '1';`
+
+This will update the sGPA column of the student's row whose sID is equal to 1.
+
+## Removing data from the database:
+
+In order to remove a row from your database, issue a DELETE command.
+
+`DELETE FROM Students WHERE sID = '1';`
+
+This deletes the row for the student whose sID is equal to 1.
+
+In order to remove a table from the database, issue the DROP command.
+
+`DROP TABLE Students;`
+
+In order to remove a database entirely, same as before.
+
+`DROP DATABASE UniversityDB;`
