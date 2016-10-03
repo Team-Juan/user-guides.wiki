@@ -21,5 +21,13 @@
 * Hover over "Instance State" and select "Stop"
 * Your instance should now stop and it will no longer charge you money
 
-## IMPORTANT
-* Your instance must be running when you want to work on it.
+## IMPORTANT / OTHER
+* You can create as many instances as you would like
+* Your instance must be running when you want to work on it
+
+
+## Checking Your Balance
+* You can check your balance at any time by clicking on "your name" in the top left hand corner
+* Select "Billing & Cost Management"
+* Select "Bills" on the right hand side
+* This is your Billing Summary
