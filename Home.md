@@ -1,6 +1,6 @@
 ### Welcome to our User Guides.
 
-#  We have the following User Guides listed here:
+#  We have the following User Guides:
 
 * Linux Commands
 * SQL/MYSQL
