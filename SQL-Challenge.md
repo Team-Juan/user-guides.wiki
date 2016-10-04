@@ -107,3 +107,35 @@ Delete all rows from the Employees and Products tables. Drop both tables. Drop t
 `INSERT INTO Products(NULL, "XL Tablet", "Our biggest tablet yet!", 350);`
 
 `INSERT INTO Products(NULL, "Blue Baseball Cap", "It's so blue!", 10);`
+
+
+`/* Part 3 *\`
+
+`SELECT * FROM Employees;`
+
+`SELECT * FROM Products;`
+
+`SELECT fName, lName FROM Employees;`
+
+`SELECT * FROM Employees WHERE fName LIKE 'S%';`
+
+`SELECT * FROM Products WHERE pPrice > 50;`
+
+
+`/* Part 4 *\`
+
+`UPDATE Employees SET lName = 'Doe' WHERE fName = 'Jane' AND lName = 'Smith';`
+
+`UPDATE Employees SET eTitle = 'Developer II', eSalary = '85000' WHERE fName = 'John' AND lName = 'Doe';`
+
+`UPDATE Products SET pPrice = '400' WHERE pName = 'XL Tablet';`
+
+`UPDATE Products SET pPrice = pPrice/10 WHERE pName = 'Calculator';`
+
+`/* Part 5 *\`
+
+`DELETE FROM Employees, Products;`
+
+`DROP TABLE Employees, Products;`
+
+`DROP DATABASE MegaCorp;`
