@@ -55,7 +55,7 @@ Let's explain each step:
 
 Now a database that has an empty table is not very useful, although I'm sure there is someone out there who could find use for an empty table. So in order to solve this problem we have to add rows to our table. To do this we complete an INSERT statement. There are two different methods of using an INSERT statement.
 
-`INSERT INTO Students(sID, fName, lName, sYear, sGPA);`
+`INSERT INTO Students(sID, fName, lName, sYear, sGPA)`
 
 `VALUES (NULL, "John", "Doe", 2018, 3.752);`
 
