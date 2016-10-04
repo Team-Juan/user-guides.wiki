@@ -6,11 +6,11 @@ SQL is a programming language that stands for **S**tructured **Q**uery **L**angu
 
 SQL is used worldwide as a database management language. It is the standard language that nearly everyone uses when manipulating databases. In order to use SQL, you must issue query statement commands to the database. One such example of an SQL statement:
 
-`/* This is a comment. You can provide simple notes in comment blocks. *\  `
+`/* This is a comment. You can provide simple notes in comment blocks. */  `
 
 `SELECT sID, fName, lName FROM Students WHERE lName LIKE 'A%';`  `
 
-`/* This SQL statement will be explained below. *\`
+`/* This SQL statement will be explained below. */`
 
 Capitalization of command words (such as SELECT) is not necessary, but makes your code easier to read, practice good habits! However, capitalization can matter when refereeing to specific databases, tables, or rows! A table named 'Students' is different from a table named 'sTuDeNtS' depending on the database software.
 
