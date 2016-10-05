@@ -7,8 +7,9 @@ When starting the server, sign in with the username that is connected to the ser
 `"mkdir name"  -To create a new sub directory (folder) use this command and where it says "name" type what you want the folder to be called.     `
 `"cd name"  -This will allow you to change directories. Where it says "name" type what directory you would like to go into.    `
 `"cd"  -Type this command to return to the home directory.     `
+
 `"cd .."  -When you need to go up a level in the directories, the ".." will be used.     `
-`"cd /"  -Will take you to the root directory.    `
+`"cd /"  -Will take you to the root directory.    `   
 `"touch name.txt"  -The touch command will create a document with the name, and file type provided.     `
 `"pwd"  -This will print out your working directory.    `
 `"cp name.txt name"  -Using the cp command, you can copy a file (name.txt) and paste it into a sub directory (name).    `
