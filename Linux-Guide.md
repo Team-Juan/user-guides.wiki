@@ -15,7 +15,7 @@ When starting the server, sign in with the username that is connected to the ser
 "rm name.txt"  -The rm command will let you remove a file, just give the file's name.    
 "mv name.txt eman.txt"  -This will rename the file.      
 "mv eman.txt name"  -The mv command can also be used to move a file to another folder.     
-"more name.txt"  -With the more command you can view files page by page.
+"more name.txt"  -With the more command you can view files page by page.     
 "less name.txt"  -Similar to the more command, the less command lets you view files line by line, moving around the file with the arrow keys.
 
 
