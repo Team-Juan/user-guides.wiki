@@ -59,7 +59,7 @@ Reference-style:
 
 [logo]: https://github.com/adam-p/markdown-here/raw/master/src/common/images/icon48.png "Logo Title Text 2"
 
-# D2l git username settings/pair programming guide
+# D2L git username settings/pair programming guide
 
 When you set up your first git repository on your own computer or dev server we typed (with your name in place of Jane Doe):
 
