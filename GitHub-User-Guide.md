@@ -58,3 +58,34 @@ Reference-style:
 ![alt text][logo]
 
 [logo]: https://github.com/adam-p/markdown-here/raw/master/src/common/images/icon48.png "Logo Title Text 2"
+
+# D2l git username settings/pair programming guide
+
+When you set up your first git repository on your own computer or dev server we typed (with your name in place of Jane Doe):
+
+git config --global user.name "Jane Doe"
+git config --global user.email "doej01@mounties.mansfield.edu"
+But this creates a problem if you are doing pair programming or have different users working on your computer. To handle another worker using your computer temporarily set the user name for the repository they are working on as shown below without the --global option. 
+
+git config user.name "Bob Smith"
+git config user.email "smithb01@mounties.mansfield.edu"
+And when the original user comes back then set it back to that user:
+
+git config user.name "Jane Doe"
+git config user.email "doej01@mounties.mansfield.edu"
+
+When pair programming do the following:
+
+git config user.name "Jane Doe and Bob Smith"
+
+
+To see your local settings type:
+
+git config user.name
+
+git config user.email
+
+# Additional Places for extra help
+
+http://gitref.org/index.html
+https://github.com/adam-p/markdown-here/wiki/Markdown-Cheatsheet#headers
