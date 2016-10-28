@@ -1,5 +1,5 @@
 ### Logging In and Out
-When starting the server, sign in with the username that is connected to the server. Then, if required, type the password associated with that account. Note: The password will NOT display on the the screen. To logout, type "logout", without the quote marks, and press enter.
+When starting the server, sign in with the username that is connected to the server. Then, if required, type the password associated with that account. Note: The password will NOT display on the screen. To logout, type "logout", without the quote marks, and press enter.
 
 ### Basic Commands
 `"ls"  -This command will list files and folders in your current directory.`
