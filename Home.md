@@ -3,7 +3,7 @@
 #  We have the following User Guides:
 
 * Linux Commands
-* SQL/MYSQL
+* SQL/MYSQL (See if you can complete the challenge)
 * Java JDBC
 * Git/GitHub
 * AWS Cloud Server Setup
