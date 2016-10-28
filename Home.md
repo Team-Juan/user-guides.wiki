@@ -2,7 +2,7 @@
 
 #  We have the following User Guides:
 
-* Linux Commands
+<a href="https://github.com/Team-Juan/user-guides/wiki/Linux-Guide" Linux Commands </a>
 * SQL/MYSQL
 * Java JDBC
 * Git/GitHub
