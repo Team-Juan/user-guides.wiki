@@ -5,7 +5,7 @@
 * Click on EC2
 * On the left hand side you will see "instances" click on it
 * Along the top you will see a blue button that says "Launch Instant" click on it
-* Find the Amazon Machine Image (AMI) image you want
+* Find the Amazon Machine Image (AMI) you want
 * Click on select on the left hand side
 * Choose the Instance Type
 * Configure the Instance you selected
