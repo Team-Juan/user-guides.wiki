@@ -1,4 +1,4 @@
-## AWS Cloud Server Setup
+## AWS Cloud Server Setup (EC2)
 * Go to `https://aws.amazon.com/`
 * Create a Login for AWS
 * Go to Services up in the left hand corner
