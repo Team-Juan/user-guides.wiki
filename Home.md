@@ -7,3 +7,4 @@
 * Java JDBC
 * Git/GitHub
 * AWS Cloud Server Setup
+* Trello
